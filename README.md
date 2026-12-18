@@ -160,7 +160,18 @@ Zero external test runners or packages required.
 
 > **Why Autonomous Agent Stack ($29)?** Starting in **v1.1.0**, Autonomous Agent Stack is **All-in-One Batteries-Included**: it bundles the DAG Workboard, Swarm Coordinator, and Teamwork Gated Delivery engines alongside `stack_bridge.py`. You do **not** need to purchase the standalone skills separately — only Python 3.10+ is required.
 >
-> **Interactive 1080p Live-CLI Demos:** Watch all four real terminal executions side by side at **[orionx.nl/agent-stack](https://orionx.nl/agent-stack/)**.
+> **Interactive 1080p Live-CLI Demos:** Watch all four real terminal executions side by side at **[orionx.nl/agent-stack](https://orionx.nl/agent-stack/?utm_source=github&utm_medium=readme&utm_campaign=launch-dec2026&utm_content=swarm-coordinator-oss)**.
+
+---
+
+## Related Tools (OrionX Agent Stack)
+
+- **Free Agensi.io Listing:** [Swarm Coordinator on Agensi.io](https://agensi.io/skills/swarm-coordinator-shared-board-for-parallel-agents)
+- **Other Free MIT Open-Source Skills (Pure Python 3.10+ stdlib):**
+  - **[Session Handoff Context Pack](https://github.com/JwP-O7O/session-handoff-context-pack)** *(MIT / Free)* — Packs a compact, secret-safe `HANDOFF.md` snapshot of git state, diffs, TODOs, opt-in tests, and open workboard tasks, prints a ready-to-paste resume prompt, and verifies freshness.
+  - **[TLA+ Model Checking Helper](https://github.com/JwP-O7O/tla-plus-model-checking-helper)** *(MIT / Free)* — Static TLA+ spec linter, TLC counterexample state-diff & lasso-loop debugger, `.cfg` generator, and distributed-systems pattern scaffolder.
+- **All-in-One Suite ($29 one-time):** **[Autonomous Agent Stack](https://agensi.io/skills/autonomous-agent-stack-full-lifecycle-orchestrator)** — Batteries-included v1.1.0 bundle combining Macro DAG Workboard, Meso Swarm Coordinator, Micro Teamwork Gated Delivery, and `stack_bridge.py`.
+- **Full 6-Skill Showcase & Live-CLI Demos:** [orionx.nl/agent-stack](https://orionx.nl/agent-stack/?utm_source=github&utm_medium=readme&utm_campaign=launch-dec2026&utm_content=swarm-coordinator-oss)
 
 ---
 
